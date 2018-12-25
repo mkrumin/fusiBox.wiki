@@ -1,7 +1,6 @@
 # Welcome to the fusiBox wiki!
 Here you ~~can~~ soon will be able to find information about what fusiBox is capable of and how to use it.
 
-
 ## Data acquisition
 ### Main fus GUI (Matlab GUI from Alan Urban and Gabriel Montaldo)
 ### Motor controller
@@ -21,3 +20,4 @@ Otherwise the acquisition is blocking the UDP communication.
 ### YStack class
 ### Analysis of Kalatsky type experiments
 ### Stimulus triggered average response
+### Visualization of raw data
