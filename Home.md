@@ -2,6 +2,21 @@
 Here you ~~can~~ soon will be able to find information about what fusiBox is capable of and how to use it.
 
 ## Data acquisition
+### How to run an mpep experiment
+#### things to start:
+##### on ZULTRA (all on the same Matlab 2015b session)
+* fus main GUI
+* motor controller
+* fusiListener
+##### on ZEITLINE (separate Matlab sessions)
+* Timeline (2017b)
+* Eye-camera (2018a)
+##### on ZATTEO
+* tlvs
+##### on ZZZ (separate Matlab sessions)
+* mpepRetransmitter
+* mpep
+
 ### Main fus GUI (Matlab GUI from Alan Urban and Gabriel Montaldo)
 ### Motor controller
 ### fusiListener (UDP client)
